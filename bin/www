@@ -87,4 +87,5 @@ function onListening() {
     ? 'pipe ' + addr
     : 'port ' + addr.port;
   debug('Listening on ' + bind);
+  console.log('✅ Servidor corriendo y escuchando en el puerto ' + addr.port);
 }
